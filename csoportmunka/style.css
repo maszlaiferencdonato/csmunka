@@ -1,0 +1,45 @@
+html{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background-image: url(clean-blue-sky-and-white-clouds-sky-background-with-space-for-decoration-and-used-to-make-wallpaper-or-bring-to-work-in-graphic-design-free-photo.jpg);
+}
+
+#logo{
+    width: 100px;
+}
+h1{
+    color: white;
+    margin: 10px;
+}
+fieldset{
+    width: 750px
+    
+}
+header{
+    background-color: rgb(10, 10, 94);
+    display: flex;
+    
+    width: 750px;
+    height: 100px;
+    padding: 0 15px;
+    margin-bottom: 5px;
+}
+
+header p{
+    color: white;
+    margin:10px
+}
+footer p{
+    color: white;
+    margin:10px;
+}
+footer{
+    color: white;
+    background-color: rgb(10, 10, 94);
+    display: flex; 
+    width: 750px;
+    height: 100px;
+    padding: 0 15px;
+    margin-top: 10px;
+}

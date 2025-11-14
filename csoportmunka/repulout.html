@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Repülőút</title>
+</head>
+
+<body>
+    
+    <header>
+        <img id="logo" src="bookair.png" alt="BookAir" >
+        <h1>BookAir</h1>
+    </header>
+    <form action="" method="get">
+
+
+        <fieldset>
+            <legend>Foglaló adatai</legend>
+
+            <label for="vezNev">Vezeték név:</label>
+            <input type="text" name="vezNev" id="vezNev" value="" maxlength="20" placeholder="Családi neve">
+            <label for="kerNev">Kereszt név:</label>
+            <input type="text" name="kerNev" id="kerNev" value="" maxlength="20" placeholder="Kereszt neve"><br>
+            <label for="email">Email:</label>
+            <input type="text" name="email" id="email" placeholder="asdasd@asd.com"><br>
+            <label for="tel">Telefonszám:</label>
+            <input type="text" name="tel" id="tel" maxlength="11" placeholder="06123456789"><br>
+            <label for="fizetes">Fizetés:</label>
+            <input type="radio" name="fizetes" id="utalas" value="utalas">
+            <label for="utalas">Utalás</label>
+            <input type="radio" name="fizetes" id="bankkártya" value="bankkártya">
+            <label for="bankkártya">Bankkártya</label>
+            
+        </fieldset>
+
+
+
+        <fieldset>
+            <legend>Foglalási adatok</legend>
+
+            <label for="oazonosito">Okmány azonosító:</label>
+            <input type="radio" name="ok" id="ulevel" value="ulevel">
+            <label for="ulevel">Útlevél</label>
+            <input type="radio" name="ok" id="szemig" value="szemig">
+            <label for="szemig">Személyi igazolvány</label><br>
+            
+            <label for="honnan">Honnan:</label>
+                <input type="text"><br>
+            <label for="hova">Hová:</label>
+                <input type="text"><br>
+                
+            <label for="date">Dátum</label>
+                <input type="date" name="date" id="date"><br>
+
+            <label for="szeks">Széksorszám:</label>
+                <select id="szeks" name="szeks">
+                    <option value="1-5">1-5</option>
+                    <option value="6-10">6-10</option>
+                    <option value="11-15">11-15</option>
+                    <option value="16-20">16-20</option>
+                    <option value="21-25">21-25</option>
+                    <option value="26+">26+</option>
+                </select><br>
+                
+            <label>Szolgáltatások:</label>
+                <input type="checkbox" name="szolg" id="szolg" value="etel">
+                <label for="szolg">Étkeztetés</label>
+                <input type="checkbox" name="szolg" id="szolg" value="kpoggyasz">
+                <label for="szolg">Kézi poggyász</label>
+                <input type="checkbox" name="szolg" id="szolg" value="ablak">
+                <label for="szolg">Ablak meletti</label>
+                <input type="checkbox" name="szolg" id="szolg" value="elsobbsegi">
+                <label for="szolg">Elsőbbségi beszállás</label>
+                <input type="checkbox" name="szolg" id="szolg" value="bizt">
+                <label for="szolg">Csomagbiztosítás</label>
+
+
+        </fieldset>
+        <footer>
+            <p>© 2025 BookAir.hu | Minden jog fenntartva.</p><br>
+
+            <p><a href="https://www.naih.hu/adatkezelesi-tajekoztatok">Adtakezelési Tájékoztató</a></p>
+        </footer>
+        
+    </form>
+</body>
+</html>
